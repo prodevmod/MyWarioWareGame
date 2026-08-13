@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://drjnwodke0q5r"]
+
+[ext_resource type="Script" uid="uid://hr5tc875f36u" path="res://scenes/minigame_2.gd" id="1_dqa6p"]
+[ext_resource type="Texture2D" uid="uid://bablxvrvbypww" path="res://brick_wall.png" id="1_xdwh2"]
+[ext_resource type="Texture2D" uid="uid://bes8grk5b3wle" path="res://Heart.png" id="2_ju4f3"]
+[ext_resource type="Script" uid="uid://vdgm3s8s2fjw" path="res://scenes/clicker.gd" id="3_ksu6r"]
+[ext_resource type="PackedScene" uid="uid://dt4lm70fwk56k" path="res://scenes/game_scene.tscn" id="4_dqa6p"]
+
+[node name="Minigame2" type="Node2D" unique_id=1914427021]
+script = ExtResource("1_dqa6p")
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=467833904]
+scale = Vector2(6.9394283, 5.608408)
+scroll_offset = Vector2(1.5258789e-05, -2966)
+
+[node name="Background" type="TextureRect" parent="Parallax2D" unique_id=1131534209]
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("1_xdwh2")
+
+[node name="Button_1" type="TextureButton" parent="." unique_id=1846957596]
+offset_left = 232.0
+offset_top = 428.0
+offset_right = 382.0
+offset_bottom = 578.0
+texture_normal = ExtResource("2_ju4f3")
+script = ExtResource("3_ksu6r")
+
+[node name="Button_2" type="TextureButton" parent="." unique_id=1367942495]
+offset_left = 594.0
+offset_top = 186.0
+offset_right = 744.0
+offset_bottom = 336.0
+texture_normal = ExtResource("2_ju4f3")
+script = ExtResource("3_ksu6r")
+
+[node name="Button_3" type="TextureButton" parent="." unique_id=1434813698]
+offset_left = 981.0
+offset_top = 457.0
+offset_right = 1131.0
+offset_bottom = 607.0
+texture_normal = ExtResource("2_ju4f3")
+script = ExtResource("3_ksu6r")
+
+[node name="Button_4" type="TextureButton" parent="." unique_id=350580271]
+offset_left = 65.0
+offset_top = 34.0
+offset_right = 215.0
+offset_bottom = 184.0
+texture_normal = ExtResource("2_ju4f3")
+script = ExtResource("3_ksu6r")
+
+[node name="ThemedTimer" parent="." unique_id=560770641 instance=ExtResource("4_dqa6p")]
+
+[connection signal="pressed" from="Button_1" to="." method="_on_button_1_pressed"]
+[connection signal="pressed" from="Button_2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button_3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Button_4" to="." method="_on_button_4_pressed"]

@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dt4lm70fwk56k"]
+
+[ext_resource type="Script" uid="uid://cc1i8gi4rugi3" path="res://scenes/ThemedTimer.gd" id="1_w5aja"]
+
+[node name="ThemedTimer" type="Node2D" unique_id=560770641]
+script = ExtResource("1_w5aja")
+
+[node name="Background" type="TextureRect" parent="." unique_id=837102250]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="timer" type="RichTextLabel" parent="." unique_id=802022231]
+offset_left = 983.0
+offset_right = 1151.0
+offset_bottom = 128.0
+theme_override_constants/outline_size = 40
+theme_override_font_sizes/normal_font_size = 100
+text = "0.0"
+scroll_active = false

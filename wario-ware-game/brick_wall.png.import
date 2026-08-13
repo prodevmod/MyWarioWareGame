@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dk2gwc57g4liu"
-path="res://.godot/imported/pixil-frame-0 (2).png-3518ea07d4b7b07323f6a64175fb6f0f.ctex"
+uid="uid://bablxvrvbypww"
+path="res://.godot/imported/brick_wall.png-7b6031e8d56d96220e4ce1d93c5df272.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://pixil-frame-0 (2).png"
-dest_files=["res://.godot/imported/pixil-frame-0 (2).png-3518ea07d4b7b07323f6a64175fb6f0f.ctex"]
+source_file="res://brick_wall.png"
+dest_files=["res://.godot/imported/brick_wall.png-7b6031e8d56d96220e4ce1d93c5df272.ctex"]
 
 [params]
 

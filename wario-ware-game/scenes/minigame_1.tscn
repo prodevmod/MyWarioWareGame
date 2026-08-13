@@ -1,0 +1,310 @@
+[gd_scene format=3 uid="uid://1klc88s7mxil"]
+
+[ext_resource type="Script" uid="uid://bmryqdroeoiji" path="res://scenes/minigame_1.gd" id="1_j1cg4"]
+[ext_resource type="Texture2D" uid="uid://bablxvrvbypww" path="res://brick_wall.png" id="2_vc5od"]
+[ext_resource type="PackedScene" uid="uid://x37ogllew5qs" path="res://Scenes/Player.tscn" id="3_xpvfh"]
+[ext_resource type="Script" uid="uid://cgw7wcyvtqbsa" path="res://scenes/battery.gd" id="4_r58ir"]
+[ext_resource type="Texture2D" uid="uid://bes8grk5b3wle" path="res://Heart.png" id="5_oxfl2"]
+[ext_resource type="PackedScene" uid="uid://dt4lm70fwk56k" path="res://scenes/game_scene.tscn" id="6_1digs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xadyu"]
+size = Vector2(40, 40)
+
+[sub_resource type="Animation" id="Animation_o6yob"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Battery1:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(213, 528)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Battery2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(655, 403)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Battery3:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(223, 263)]
+}
+
+[sub_resource type="Animation" id="Animation_5txvl"]
+resource_name = "floating"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Battery1:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(213, 528), Vector2(213, 494)]
+}
+
+[sub_resource type="Animation" id="Animation_f6tb2"]
+resource_name = "floating2"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Battery2:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(655, 403), Vector2(655, 374)]
+}
+
+[sub_resource type="Animation" id="Animation_0uv5o"]
+resource_name = "floating3"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Battery3:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(223, 263), Vector2(223, 231)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0uv5o"]
+_data = {
+&"RESET": SubResource("Animation_o6yob"),
+&"floating": SubResource("Animation_5txvl"),
+&"floating2": SubResource("Animation_f6tb2"),
+&"floating3": SubResource("Animation_0uv5o")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dxr5g"]
+size = Vector2(40, 64.999985)
+
+[node name="Minigame1" type="Node2D" unique_id=803199865]
+script = ExtResource("1_j1cg4")
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=977638990]
+scale = Vector2(6.9394283, 5.608408)
+scroll_offset = Vector2(1.5258789e-05, -2966)
+
+[node name="Background" type="TextureRect" parent="Parallax2D" unique_id=1676360340]
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("2_vc5od")
+
+[node name="Platform1" type="StaticBody2D" parent="." unique_id=1276106876]
+position = Vector2(-977, 629.00006)
+scale = Vector2(119.98043, 1.1932896)
+
+[node name="ColorRect" type="ColorRect" parent="Platform1" unique_id=1106743162]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.7607843, 0.74509805, 0.56078434, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform1" unique_id=1596800483]
+visible = false
+position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_xadyu")
+
+[node name="Platform2" type="StaticBody2D" parent="." unique_id=1129818126]
+position = Vector2(552, 558.00006)
+scale = Vector2(-5.063487, 0.76541233)
+
+[node name="ColorRect" type="ColorRect" parent="Platform2" unique_id=900334676]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.7607843, 0.74509805, 0.56078434, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform2" unique_id=19052338]
+visible = false
+position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_xadyu")
+
+[node name="Platform3" type="StaticBody2D" parent="." unique_id=2074595163]
+position = Vector2(790, 482.00003)
+scale = Vector2(-5.063487, 0.76541233)
+
+[node name="ColorRect" type="ColorRect" parent="Platform3" unique_id=1443674941]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.7607843, 0.74509805, 0.56078434, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform3" unique_id=673330822]
+visible = false
+position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_xadyu")
+
+[node name="Platform4" type="StaticBody2D" parent="." unique_id=338899843]
+position = Vector2(1036, 417)
+scale = Vector2(-5.063487, 0.76541233)
+
+[node name="ColorRect" type="ColorRect" parent="Platform4" unique_id=402311005]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.7607843, 0.74509805, 0.56078434, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform4" unique_id=1526847826]
+visible = false
+position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_xadyu")
+
+[node name="Platform5" type="StaticBody2D" parent="." unique_id=1987368205]
+position = Vector2(1317, 638)
+scale = Vector2(-6.0205507, -8.031042)
+
+[node name="ColorRect" type="ColorRect" parent="Platform5" unique_id=230508626]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.7607843, 0.74509805, 0.56078434, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform5" unique_id=727426762]
+visible = false
+position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_xadyu")
+
+[node name="Platform6" type="StaticBody2D" parent="." unique_id=1935837294]
+position = Vector2(931, 222.00003)
+scale = Vector2(-5.063487, 0.76541233)
+
+[node name="ColorRect" type="ColorRect" parent="Platform6" unique_id=50067446]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.7607843, 0.74509805, 0.56078434, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform6" unique_id=799586891]
+visible = false
+position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_xadyu")
+
+[node name="Platform7" type="StaticBody2D" parent="." unique_id=2031456511]
+position = Vector2(674, 138.00002)
+scale = Vector2(-5.063487, 0.76541233)
+
+[node name="ColorRect" type="ColorRect" parent="Platform7" unique_id=525085289]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.7607843, 0.74509805, 0.56078434, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform7" unique_id=771013122]
+visible = false
+position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_xadyu")
+
+[node name="Platform8" type="StaticBody2D" parent="." unique_id=1380428435]
+position = Vector2(360.00006, 347)
+scale = Vector2(-5.063487, 0.76541233)
+
+[node name="ColorRect" type="ColorRect" parent="Platform8" unique_id=181615380]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.7607843, 0.74509805, 0.56078434, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform8" unique_id=802175390]
+visible = false
+position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_xadyu")
+
+[node name="Player" parent="." unique_id=45425640 instance=ExtResource("3_xpvfh")]
+position = Vector2(67, 548)
+scale = Vector2(0.22119111, 0.201161)
+
+[node name="Battery1" type="Node2D" parent="." unique_id=1386673446]
+position = Vector2(213, 528)
+script = ExtResource("4_r58ir")
+
+[node name="animation" type="AnimationPlayer" parent="Battery1" unique_id=1579522665]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_0uv5o")
+
+[node name="Battery" type="TextureRect" parent="Battery1" unique_id=1760368555]
+offset_left = 1.5258789e-05
+offset_top = 1.0
+offset_right = 150.00002
+offset_bottom = 151.0
+scale = Vector2(0.43999976, 0.47999996)
+texture = ExtResource("5_oxfl2")
+
+[node name="Area2D" type="Area2D" parent="Battery1" unique_id=262456054]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Battery1/Area2D" unique_id=315590947]
+position = Vector2(32, 35.687378)
+shape = SubResource("RectangleShape2D_dxr5g")
+
+[node name="Battery2" type="Node2D" parent="." unique_id=1160121346]
+position = Vector2(655, 403)
+script = ExtResource("4_r58ir")
+
+[node name="animation" type="AnimationPlayer" parent="Battery2" unique_id=878905701]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_0uv5o")
+
+[node name="Battery" type="TextureRect" parent="Battery2" unique_id=437131334]
+offset_left = 1.5258789e-05
+offset_top = 1.0
+offset_right = 150.00002
+offset_bottom = 151.0
+scale = Vector2(0.43999976, 0.47999996)
+texture = ExtResource("5_oxfl2")
+
+[node name="Area2D" type="Area2D" parent="Battery2" unique_id=856617136]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Battery2/Area2D" unique_id=839305314]
+position = Vector2(32, 35.687378)
+shape = SubResource("RectangleShape2D_dxr5g")
+
+[node name="Battery3" type="Node2D" parent="." unique_id=1730516384]
+position = Vector2(223, 263)
+script = ExtResource("4_r58ir")
+
+[node name="animation" type="AnimationPlayer" parent="Battery3" unique_id=1700107089]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_0uv5o")
+
+[node name="Battery" type="TextureRect" parent="Battery3" unique_id=1121414353]
+offset_left = 1.5258789e-05
+offset_top = 1.0
+offset_right = 150.00002
+offset_bottom = 151.0
+scale = Vector2(0.43999976, 0.47999996)
+texture = ExtResource("5_oxfl2")
+
+[node name="Area2D" type="Area2D" parent="Battery3" unique_id=902906733]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Battery3/Area2D" unique_id=877559970]
+position = Vector2(32, 35.687378)
+shape = SubResource("RectangleShape2D_dxr5g")
+
+[node name="ThemedTimer" parent="." unique_id=560770641 instance=ExtResource("6_1digs")]
+
+[connection signal="battery_collected" from="Battery1" to="." method="_on_battery_1_battery_collected"]
+[connection signal="battery_collected" from="Battery2" to="." method="_on_battery_2_battery_collected"]
+[connection signal="battery_collected" from="Battery2" to="." method="battery_collected"]
+[connection signal="battery_collected" from="Battery3" to="." method="_on_battery_3_battery_collected"]
