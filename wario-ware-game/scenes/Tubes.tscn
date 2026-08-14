@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://cnf73j6o3hqm8"]
+
+[ext_resource type="Script" uid="uid://d3jihh2jamel3" path="res://scenes/tubes.gd" id="1_dcou5"]
+[ext_resource type="Texture2D" uid="uid://bablxvrvbypww" path="res://brick_wall.png" id="2_fnra6"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_xadyu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xadyu"]
+size = Vector2(31.5, 465)
+
+[node name="Tubes" type="Node2D" unique_id=23469774]
+script = ExtResource("1_dcou5")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=246153691]
+position = Vector2(0, 310)
+scale = Vector2(31.68, 461.54)
+mesh = SubResource("QuadMesh_xadyu")
+texture = ExtResource("2_fnra6")
+
+[node name="MeshInstance2D2" type="MeshInstance2D" parent="." unique_id=183767108]
+position = Vector2(0, -310.5)
+scale = Vector2(31.68, 461.54)
+mesh = SubResource("QuadMesh_xadyu")
+texture = ExtResource("2_fnra6")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=969757683]
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=796636745]
+position = Vector2(0.5, 310)
+shape = SubResource("RectangleShape2D_xadyu")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Area2D" unique_id=1310857325]
+position = Vector2(0.7499999, -310.49997)
+scale = Vector2(0.9999998, 0.9999999)
+shape = SubResource("RectangleShape2D_xadyu")
+
+[connection signal="hit_tube" from="." to="." method="_on_hit_tube"]
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

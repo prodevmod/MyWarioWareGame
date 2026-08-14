@@ -114,6 +114,7 @@ script = ExtResource("1_j1cg4")
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=977638990]
 scale = Vector2(6.9394283, 5.608408)
 scroll_offset = Vector2(1.5258789e-05, -2966)
+autoscroll = Vector2(-250, 0)
 
 [node name="Background" type="TextureRect" parent="Parallax2D" unique_id=1676360340]
 offset_right = 1152.0
@@ -228,6 +229,51 @@ offset_bottom = 40.0
 color = Color(0.7607843, 0.74509805, 0.56078434, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Platform8" unique_id=802175390]
+visible = false
+position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_xadyu")
+
+[node name="Platform9" type="StaticBody2D" parent="." unique_id=686628945]
+position = Vector2(1317, 641)
+rotation = 3.1415927
+scale = Vector2(3.9005508, 17.711042)
+
+[node name="ColorRect" type="ColorRect" parent="Platform9" unique_id=1782136028]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.7607843, 0.74509805, 0.56078434, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform9" unique_id=1994940726]
+visible = false
+position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_xadyu")
+
+[node name="Platform10" type="StaticBody2D" parent="." unique_id=1502649983]
+position = Vector2(1317.0001, -60.999878)
+rotation = -3.1415925
+scale = Vector2(35.002136, 1.1722586)
+
+[node name="ColorRect" type="ColorRect" parent="Platform10" unique_id=1845678104]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.7607843, 0.74509805, 0.56078434, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform10" unique_id=2140924361]
+visible = false
+position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_xadyu")
+
+[node name="Platform11" type="StaticBody2D" parent="." unique_id=1647046508]
+position = Vector2(-0.99999976, 643)
+rotation = 3.1415927
+scale = Vector2(3.9005508, 17.711042)
+
+[node name="ColorRect" type="ColorRect" parent="Platform11" unique_id=1656794207]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.7607843, 0.74509805, 0.56078434, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform11" unique_id=1699287659]
 visible = false
 position = Vector2(20, 20)
 shape = SubResource("RectangleShape2D_xadyu")

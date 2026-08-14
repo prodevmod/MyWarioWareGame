@@ -5,7 +5,7 @@ var battery_collected = 0 # keeping track of battery collected
 var timer_end = false # boolean stating whether the timer ended
 
 func _ready() -> void:
-	await themed_timer.Timer(10.0) # accessing the function from the timer node
+	await themed_timer.Timer(10.0 * Global.dificulty) # accessing the function from the timer node
 	timer_end = true # timer ran out of time
 
 func _process(_delta: float) -> void: # Prefix delta with underscore

@@ -6,7 +6,7 @@ var buttons_pressed := 0
 var is_game_over := false
 
 func _ready() -> void:
-	await themed_timer.Timer(7.0)
+	await themed_timer.Timer(7.0 * Global.dificulty)
 	if not is_game_over:
 		_on_timer_end()
 

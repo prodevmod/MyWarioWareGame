@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bs8w747idxloa"]
+
+[ext_resource type="Script" uid="uid://caarky3a0vgit" path="res://scenes/minigame_3.gd" id="1_ijwtv"]
+[ext_resource type="PackedScene" uid="uid://r2ph80lr87pp" path="res://Scenes/jetpack_2d.tscn" id="2_vhxdv"]
+[ext_resource type="PackedScene" uid="uid://cnf73j6o3hqm8" path="res://scenes/Tubes.tscn" id="3_4c0c6"]
+[ext_resource type="PackedScene" uid="uid://dt4lm70fwk56k" path="res://scenes/game_scene.tscn" id="4_yiing"]
+
+[node name="Minigame3" type="Node2D" unique_id=755589746]
+script = ExtResource("1_ijwtv")
+
+[node name="Jetpack2d" parent="." unique_id=1616815619 instance=ExtResource("2_vhxdv")]
+position = Vector2(545, 291)
+
+[node name="Tubes" parent="." unique_id=23469774 instance=ExtResource("3_4c0c6")]
+position = Vector2(1030, 177)
+
+[node name="ThemedTimer" parent="." unique_id=560770641 instance=ExtResource("4_yiing")]
+position = Vector2(-2, -16)
+
+[connection signal="hit_tube" from="Tubes" to="." method="_on_tubes_hit_tube"]

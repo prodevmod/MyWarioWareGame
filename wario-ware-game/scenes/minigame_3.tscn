@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://bs8w747idxloa"]
+
+[ext_resource type="Script" uid="uid://caarky3a0vgit" path="res://scenes/minigame_3.gd" id="1_ijwtv"]
+[ext_resource type="PackedScene" uid="uid://r2ph80lr87pp" path="res://Scenes/jetpack_2d.tscn" id="2_vhxdv"]
+[ext_resource type="Texture2D" uid="uid://drsic0m4m4gr6" path="res://bbackground.png" id="4_nuwo7"]
+[ext_resource type="PackedScene" uid="uid://dt4lm70fwk56k" path="res://scenes/game_scene.tscn" id="4_yiing"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4c0c6"]
+size = Vector2(1154.0005, 47.000015)
+
+[node name="Minigame3" type="Node2D" unique_id=755589746]
+script = ExtResource("1_ijwtv")
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=763083385]
+repeat_size = Vector2(1151, 0)
+autoscroll = Vector2(-250, 0)
+follow_viewport = false
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=1278315562]
+position = Vector2(582, 553)
+scale = Vector2(1.809375, 1.725)
+texture = ExtResource("4_nuwo7")
+
+[node name="Jetpack2d" parent="." unique_id=1616815619 instance=ExtResource("2_vhxdv")]
+position = Vector2(545, 291)
+
+[node name="ThemedTimer" parent="." unique_id=560770641 instance=ExtResource("4_yiing")]
+position = Vector2(-2, -16)
+
+[node name="Timer" type="Timer" parent="." unique_id=740150341]
+wait_time = 1.5
+one_shot = true
+autostart = true
+
+[node name="Area2D" type="Area2D" parent="." unique_id=671462493]
+position = Vector2(179.99998, 311.99997)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1199493818]
+position = Vector2(394.99988, 358.50003)
+scale = Vector2(0.99999964, 0.99999964)
+shape = SubResource("RectangleShape2D_4c0c6")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Area2D" unique_id=2056456918]
+position = Vector2(393, -334)
+scale = Vector2(0.9999998, 0.9999999)
+shape = SubResource("RectangleShape2D_4c0c6")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

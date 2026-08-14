@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://cp027yoqdfc5f"]
+
+[ext_resource type="Script" uid="uid://mxsou8wge7qu" path="res://scenes/winner_screen.gd" id="1_8sj2o"]
+[ext_resource type="Texture2D" uid="uid://bjol4jjqv6qiw" path="res://winner_bg.png" id="1_mm6lb"]
+
+[node name="WinnerScreen" type="Node2D" unique_id=711131137]
+script = ExtResource("1_8sj2o")
+
+[node name="Background" type="TextureRect" parent="." unique_id=2034540703]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_mm6lb")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=561154796]
+offset_left = 88.0
+offset_top = 419.0
+offset_right = 662.0
+offset_bottom = 616.0
+
+[node name="Main" type="Button" parent="VBoxContainer" unique_id=896026569]
+layout_mode = 2
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 26
+text = "Main Menu"
+
+[node name="Quit" type="Button" parent="VBoxContainer" unique_id=1290389897]
+layout_mode = 2
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 26
+text = "Quit
+"
+
+[node name="Label" type="Label" parent="." unique_id=357913858]
+offset_left = 43.0
+offset_top = 126.0
+offset_right = 701.0
+offset_bottom = 181.0
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 40
+text = "You completed the hard mode"
+horizontal_alignment = 1
+vertical_alignment = 1
