@@ -1,26 +1,31 @@
 extends Node2D
 
 @onready var tubes :PackedScene = preload("res://scenes/Tubes.tscn")
-@onready var themed_timer: Node2D = $ThemedTimer # Make sure this node exists in your Minigame1 scene tree!
+@onready var themed_timer: Node2D = $ThemedTimer 
 var timer_end = false # boolean stating whether the timer ended
 
 func _ready() -> void:
 	await themed_timer.Timer(10.0 + 5 / Global.dificulty) # accessing the function from the timer node
 	timer_end = true # timer ran out of time
 
-func _process(_delta: float) -> void: # Prefix delta with underscore
+func _process(_delta: float) -> void: 
 	if timer_end:
-		if Global.minigames_done > 3:
-			get_tree().change_scene_to_file("res://scenes/done_screen.tscn") 
+		# Check if the player won (completed 3 or more minigames)
+		if Global.minigames_done >= 3:
+			Global.play_music(Global.winner_audio)
+			get_tree().call_deferred("change_scene_to_file", "res://scenes/winner_screen.tscn") 
 		else:
-			get_tree().change_scene_to_file("res://scenes/timer_screen.tscn") 
+			get_tree().call_deferred("change_scene_to_file", "res://scenes/timer_screen.tscn")
 	
 
 
 func _on_tubes_hit_tube() -> void:
 	Global.lives -= 1
 	Global.minigames_done -= 1
-	get_tree().call_deferred("change_scene_to_file", "res://scenes/timer_screen.tscn")
+	
+	# Only switch to the timer screen if the player still has lives left!
+	if Global.lives > 0:
+		get_tree().call_deferred("change_scene_to_file", "res://scenes/timer_screen.tscn")
 
 
 func _on_timer_timeout() -> void:

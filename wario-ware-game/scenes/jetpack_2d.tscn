@@ -3,8 +3,9 @@
 [ext_resource type="Script" uid="uid://ccgce1bckyao2" path="res://jetpack_2d.gd" id="1_twmfo"]
 [ext_resource type="Texture2D" uid="uid://c2rpmhi56agvw" path="res://flying.png" id="2_exkrb"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_knrgt"]
-size = Vector2(340, 126.625)
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yiing"]
+radius = 49.674515
+height = 331.47372
 
 [node name="jetpack_2d" type="CharacterBody2D" unique_id=1616815619]
 scale = Vector2(0.3200013, 0.43999958)
@@ -15,10 +16,12 @@ texture = ExtResource("2_exkrb")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1087401141]
 position = Vector2(-3, 4)
-shape = SubResource("RectangleShape2D_knrgt")
+rotation = 1.5651263
+shape = SubResource("CapsuleShape2D_yiing")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=705883999]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1880354368]
-position = Vector2(-1, 3)
-shape = SubResource("RectangleShape2D_knrgt")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1230947377]
+position = Vector2(-3, 4)
+rotation = 1.5651263
+shape = SubResource("CapsuleShape2D_yiing")

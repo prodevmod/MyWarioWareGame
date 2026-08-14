@@ -12,6 +12,11 @@ func _process(_delta: float) -> void:
 
 
 func _on_start_pressed() -> void:
+	# Reset stats for a brand new game
+	Global.lives = 5
+	Global.minigames_done = 0
+	Global.play_music(Global.game_audio)
+	
 	get_tree().change_scene_to_file("res://scenes/timer_screen.tscn")
 
 

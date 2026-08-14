@@ -12,13 +12,13 @@ size = Vector2(31.5, 465)
 script = ExtResource("1_dcou5")
 
 [node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=246153691]
-position = Vector2(0, 310)
+position = Vector2(0, 325.5)
 scale = Vector2(31.68, 461.54)
 mesh = SubResource("QuadMesh_xadyu")
 texture = ExtResource("2_fnra6")
 
 [node name="MeshInstance2D2" type="MeshInstance2D" parent="." unique_id=183767108]
-position = Vector2(0, -310.5)
+position = Vector2(0, -325.5)
 scale = Vector2(31.68, 461.54)
 mesh = SubResource("QuadMesh_xadyu")
 texture = ExtResource("2_fnra6")
@@ -27,11 +27,11 @@ texture = ExtResource("2_fnra6")
 scale = Vector2(0.99999994, 0.99999994)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=796636745]
-position = Vector2(0.5, 310)
+position = Vector2(0.5, 325.5)
 shape = SubResource("RectangleShape2D_xadyu")
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="Area2D" unique_id=1310857325]
-position = Vector2(0.7499999, -310.49997)
+position = Vector2(0.75, -325.5)
 scale = Vector2(0.9999998, 0.9999999)
 shape = SubResource("RectangleShape2D_xadyu")
 

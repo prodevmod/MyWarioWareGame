@@ -30,7 +30,7 @@ func _on_main_pressed() -> void:
 	Global.play_music(Global.game_audio)
 	
 	# Change to your main menu scene
-	get_tree().change_scene_to_file("res://scenes/title_scene.tscn".tscn")
+	get_tree().change_scene_to_file("res://scenes/title_scene.tscn")
 
 func _on_quit_pressed() -> void:
 	# Quits the game application

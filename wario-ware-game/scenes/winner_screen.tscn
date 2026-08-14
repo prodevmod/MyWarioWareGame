@@ -40,3 +40,6 @@ theme_override_font_sizes/font_size = 40
 text = "You completed the hard mode"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[connection signal="pressed" from="VBoxContainer/Main" to="." method="_on_main_pressed"]
+[connection signal="pressed" from="VBoxContainer/Quit" to="." method="_on_quit_pressed"]

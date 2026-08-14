@@ -33,8 +33,16 @@ func _ready() -> void:
 	music_player = AudioStreamPlayer.new()
 	add_child(music_player)
 	
+	# Connect the finished signal so it loops automatically
+	music_player.finished.connect(_on_music_finished)
+	
 	# Start playing the main game loop music on launch
 	play_music(game_audio)
+
+func _on_music_finished() -> void:
+	# If music is allowed to play and a stream is loaded, replay it
+	if music_enabled and music_player.stream:
+		music_player.play()
 
 func play_music(stream: AudioStream) -> void:
 	music_player.stream = stream

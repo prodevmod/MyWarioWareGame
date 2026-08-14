@@ -1,15 +1,15 @@
 [gd_scene format=3 uid="uid://cmgc8m57m1rg5"]
 
-[ext_resource type="Script" uid="uid://gjwtmig8u8si" path="res://scenes/title_scene.gd" id="1_b6ftn"]
-[ext_resource type="Texture2D" uid="uid://dpt70qs0d5084" path="res://bg.png" id="2_b6ftn"]
+[ext_resource type="Script" uid="uid://gjwtmig8u8si" path="res://scenes/title_scene.gd" id="1_faptf"]
+[ext_resource type="Texture2D" uid="uid://dpt70qs0d5084" path="res://bg.png" id="2_4k7ef"]
 
 [node name="title_scene" type="Node2D" unique_id=1303253115]
-script = ExtResource("1_b6ftn")
+script = ExtResource("1_faptf")
 
 [node name="Background" type="TextureRect" parent="." unique_id=219790447]
 offset_right = 40.0
 offset_bottom = 40.0
-texture = ExtResource("2_b6ftn")
+texture = ExtResource("2_4k7ef")
 
 [node name="Title" type="RichTextLabel" parent="." unique_id=860953693]
 offset_left = 228.0

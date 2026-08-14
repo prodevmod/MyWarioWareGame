@@ -1,6 +1,6 @@
 extends Node2D
 
-@onready var message_label: Label = $VBoxContainer/Label # Adjust path if your label is placed elsewhere
+@onready var message_label: Label = $Label # Adjust path if your label is placed elsewhere
 @onready var main_button: Button = $VBoxContainer/Main
 @onready var quit_button: Button = $VBoxContainer/Quit
 
@@ -30,7 +30,7 @@ func _on_main_pressed() -> void:
 	Global.play_music(Global.game_audio)
 	
 	# Return to main menu
-	get_tree().change_scene_to_file("res://scenes/main_menu.tscn")
+	get_tree().change_scene_to_file("res://scenes/title_scene.tscn")
 
 func _on_quit_pressed() -> void:
 	get_tree().quit()

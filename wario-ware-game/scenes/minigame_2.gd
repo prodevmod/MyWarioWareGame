@@ -25,7 +25,7 @@ func register_button_press() -> void:
 	
 	if buttons_pressed == 4:
 		is_game_over = true
-		if Global.minigames_done > 3:
+		if Global.minigames_done >= 3:
 			get_tree().change_scene_to_file("res://scenes/done_screen.tscn")
 		else:
 			get_tree().change_scene_to_file("res://scenes/timer_screen.tscn")
