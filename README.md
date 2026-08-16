@@ -32,6 +32,7 @@ Visit here: https://prodevmod.itch.io/retrominigames
 
 <img width="648" height="375" alt="image" src="https://github.com/user-attachments/assets/43f49325-2278-4ce1-9da0-ebee09c3db56" />
 
+<img width="640" height="367" alt="image" src="https://github.com/user-attachments/assets/c2c60edc-717f-4c6e-b0c7-39bf60b9ae84" />
 
 <img width="640" height="371" alt="image" src="https://github.com/user-attachments/assets/864b8c6a-e3f3-43a8-b2a5-8b0a2fd89789" />
 
