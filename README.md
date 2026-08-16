@@ -15,6 +15,7 @@ Visit here: https://prodevmod.itch.io/retrominigames
 ### 1. Menus & Navigation
 * Title Screen / Main Menu: A classic Main menu with Start Game, Settings, and Qui* options.
 * Settings Screen: 2 toggle buttons and a Back button: Easy, Medium, and Hard modes and switch Music On/Off.
+* Training screen; Train for levels you find difficult to get over!
 * Timer Screen: A scene to transition between Levels.
 
 <img width="639" height="357" alt="image" src="https://github.com/user-attachments/assets/347ce9b1-e051-43aa-b0e4-7f50656fbc00" />
@@ -23,6 +24,8 @@ Visit here: https://prodevmod.itch.io/retrominigames
 * Minigame 1: Collect All the Batteries!
 * Minigame 2: A clicker minigame!
 * Minigame 3: Flappy Bird Style game with my sprites which features a scrolling background and challenging gaps to navigate through.
+* Minigame 4: The collecting game: Dont let any console hit the ground use arrow keys (no jump available)
+* Minigame 5: A streetfighter low quality knockoff: The pc in the hard mode is kinda chalenging I guess. Use z to shoot projectile and x to punch!
 
   
 <img width="680" height="376" alt="image" src="https://github.com/user-attachments/assets/7a458163-7e90-4731-93ba-01c27adfeda7" />
@@ -61,9 +64,12 @@ Visit here: https://prodevmod.itch.io/retrominigames
 
 ---
 
-## Code & Future Plans
+## Code
 * Built using Godot Engine with clear code comments structured to make revisiting or expanding the codebase easy for future iterations (like *WarioWare 2*, stardance mission!).
-* Future Roadmap: Expand from 3 minigames up to 5 minigames after exploring further guides.
+
+##PLS FOLLOW ME ON GITHUB
+<img width="654" height="347" alt="image" src="https://github.com/user-attachments/assets/a25c1e55-9305-495c-ad66-b226bb6dfd0d" />
+<img width="659" height="362" alt="image" src="https://github.com/user-attachments/assets/e591b73a-d79b-4a6e-9aae-f12f9cb00fcb" />
 
 ## Author 
 # Rosario Alexandros Morabito
