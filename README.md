@@ -67,7 +67,8 @@ Visit here: https://prodevmod.itch.io/retrominigames
 ## Code
 * Built using Godot Engine with clear code comments structured to make revisiting or expanding the codebase easy for future iterations (like *WarioWare 2*, stardance mission!).
 
-##PLS FOLLOW ME ON GITHUB
+## PLS FOLLOW ME ON GITHUB
+
 <img width="654" height="347" alt="image" src="https://github.com/user-attachments/assets/a25c1e55-9305-495c-ad66-b226bb6dfd0d" />
 <img width="659" height="362" alt="image" src="https://github.com/user-attachments/assets/e591b73a-d79b-4a6e-9aae-f12f9cb00fcb" />
 
