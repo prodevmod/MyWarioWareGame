@@ -62,6 +62,7 @@ Visit here: https://prodevmod.itch.io/retrominigames
 * `timer_screen.tscn` — Level transition screen.
 * `winner_screen.tscn` — Custom victory display showing the specific mode completed with navigation buttons.
 * `game_over.tscn` — Defeat screen displaying flavor text based on the failed mode with navigation buttons.
+* `training.tscn` — Training Screen for testing and curious players.
 
 ---
 
